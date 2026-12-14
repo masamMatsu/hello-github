@@ -1,8 +1,5 @@
 hello
 goodbye
 second branch
-<<<<<<< HEAD
 mainで追加
-=======
 second で作業
->>>>>>> second
